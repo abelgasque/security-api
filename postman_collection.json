@@ -282,7 +282,7 @@
 	"variable": [
 		{
 			"key": "baseUrl",
-			"value": "http://localhost:9090/api",
+			"value": "http://localhost:8080/api",
 			"type": "string"
 		},
 		{
