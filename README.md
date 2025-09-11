@@ -2,6 +2,10 @@
 
 Este é um exemplo de um projeto de API em Node.js utilizando o PostgreSQL com fins educativos. O objetivo deste projeto é demonstrar como criar uma API simples para gerenciar usuários. Você pode usar este projeto como referência para aprender os conceitos básicos de desenvolvimento de APIs com Node.js e PostgreSQL.
 
+## 📸 Demonstração
+
+![Demo do Dashboard](docs/demo.png)
+
 ## Ambiente com docker-compose
 ``` bash
 docker-compose up -d --build
