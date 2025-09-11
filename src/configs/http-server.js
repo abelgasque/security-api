@@ -35,7 +35,6 @@ const createApp = () => {
     app.use("/api/health", healthRoutes);
     app.use("/api/user", authMiddleware.authenticate, userRoutes);
     app.use("/api/tenant", authMiddleware.authenticate, tenantRoutes);
-    app.use("/api/superset", authMiddleware.authenticate, supersetRoutes);
     app.use("/api/auth", authRoutes);
 
     app.use(ErrorMiddleware.handle);
