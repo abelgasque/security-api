@@ -1,15 +1,15 @@
-name: Build and Deploy Chat Middleware Docker Image
+name: Build and Deploy Security Application Docker Image
 
 on:
   push:
     branches:
-      - deploy
+      - master
     tags:
       - 'v*'
 
 jobs:
   build-deploy:
-    name: Build Chat Middleware Docker Image
+    name: Build Security Application Docker Image
     runs-on: ubuntu-latest
     environment: production
 
@@ -21,7 +21,7 @@ jobs:
       run: |
         curl -H "Content-Type: application/json" \
         -X POST \
-        -d '{"username": "Bot Docker", "content": "🚀 **Build da imagem Chat Middleware iniciado!**\nRepositório: `${{ github.repository }}`\nBranch/Tag: `${{ github.ref_name }}`"}' \
+        -d '{"username": "Bot Docker", "content": "🚀 **Build da imagem Security Application iniciado!**\nRepositório: `${{ github.repository }}`\nBranch/Tag: `${{ github.ref_name }}`"}' \
         ${{ secrets.DISCORD_WEBHOOK_URL }} || true
 
     - name: Set up Docker Buildx
@@ -57,7 +57,7 @@ jobs:
       run: |
         curl -H "Content-Type: application/json" \
         -X POST \
-        -d '{"username": "Bot Docker", "content": "✅ **Chat Middleware Docker Image Build Sucesso!**\nBranch/Tag: `${{ github.ref_name }}`"}' \
+        -d '{"username": "Bot Docker", "content": "✅ **Security Application Docker Image Build Sucesso!**\nBranch/Tag: `${{ github.ref_name }}`"}' \
         ${{ secrets.DISCORD_WEBHOOK_URL }}
 
     - name: Notify Discord (Failure)
@@ -65,5 +65,5 @@ jobs:
       run: |
         curl -H "Content-Type: application/json" \
         -X POST \
-        -d '{"username": "Bot Docker", "content": "❌ **Falha ao buildar a imagem do Chat Middleware!**\nBranch/Tag: `${{ github.ref_name }}`"}' \
+        -d '{"username": "Bot Docker", "content": "❌ **Falha ao buildar a imagem do Security Application!**\nBranch/Tag: `${{ github.ref_name }}`"}' \
         ${{ secrets.DISCORD_WEBHOOK_URL }}
