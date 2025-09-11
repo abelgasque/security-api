@@ -3,9 +3,8 @@ import app from './configs/http-server.js';
 import http from 'http';
 import { connectToDatabase } from "./database/connect.js";
 import connectToAmqp from "./configs/amqp.server.js";
-import { setupWebSocket } from './configs/websocket.server.js'; 
 
-const port = process.env.NODE_PORT || 9090;
+const port = process.env.NODE_PORT || 8080;
 
 await connectToDatabase();
 await connectToAmqp();
@@ -17,5 +16,3 @@ server.listen(port, '0.0.0.0', () => {
         console.log(`Aplicação executando em: http://localhost:${port}`);
     }
 });
-
-setupWebSocket(server);

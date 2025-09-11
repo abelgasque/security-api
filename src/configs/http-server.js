@@ -7,7 +7,6 @@ import swaggerRoutes from "../api/routes/swagger.routes.js";
 import healthRoutes from "../api/routes/health.routes.js";
 import userRoutes from "../api/routes/user.routes.js";
 import tenantRoutes from "../api/routes/tenant.routes.js";
-import supersetRoutes from "../api/routes/superset.routes.js";
 import authRoutes from "../api/routes/auth.routes.js";
 
 const allowedOrigins = process.env.CORS_ORIGINS.split(',');
