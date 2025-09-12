@@ -1,4 +1,4 @@
-import { Tenant } from "../../database/models/index.js";
+import { Tenant } from "../../infra/database/models/index.js";
 import NotFoundRequestException from "../utils/not-found-request.exception.js";
 
 class TenantsService {

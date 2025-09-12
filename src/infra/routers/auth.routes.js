@@ -1,7 +1,7 @@
 import express from "express";
 const router = express.Router();
 
-import AuthController from "../controllers/auth.controller.js";
+import AuthController from "../../api/controllers/auth.controller.js";
 const controller = new AuthController();
 
 /**

@@ -1,5 +1,5 @@
 import express from "express";
-import TenantController from "../controllers/tenant.controller.js";
+import TenantController from "../../api/controllers/tenant.controller.js";
 
 const router = express.Router();
 const controller = new TenantController();

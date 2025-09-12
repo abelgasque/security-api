@@ -1,5 +1,5 @@
 import express from "express";
-import HealthController from "../controllers/health.controller.js";
+import HealthController from "../../api/controllers/health.controller.js";
 
 const controller = new HealthController();
 const router = express.Router();
