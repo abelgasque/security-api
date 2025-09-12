@@ -1,5 +1,5 @@
 import jwt from "jsonwebtoken";
-import UserService from "../api/services/user.service.js";
+import UserService from "../services/user.service.js";
 
 const userService = new UserService();
 const { JWT_SECRET } = process.env;
