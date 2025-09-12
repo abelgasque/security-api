@@ -1,4 +1,5 @@
 import "dotenv/config";
+import './infra/monitoring/otel.js';
 import app from './configs/http-server.js';
 import http from 'http';
 import { connectToDatabase } from "./database/connect.js";
