@@ -1,6 +1,6 @@
 import "dotenv/config";
 import amqp from "amqplib";
-import { handlers } from "../queue/handlers.js";
+import { handlers } from "../api/queue/handlers.js";
 
 const {
   RABBITMQ_ENABLE,

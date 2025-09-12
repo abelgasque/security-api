@@ -1,13 +1,13 @@
 import express from "express";
 import cors from "cors";
-import { connectToDatabase } from "../../infra/database/connect.js";
-import ErrorMiddleware from "../middlewares/error.middleware.js";
-import BearerAuthMiddleware from "../middlewares/bearer-auth.middleware.js";
-import swaggerRoutes from "../../infra/routers/swagger.routes.js";
-import healthRoutes from "../../infra/routers/health.routes.js";
-import userRoutes from "../../infra/routers/user.routes.js";
-import tenantRoutes from "../../infra/routers/tenant.routes.js";
-import authRoutes from "../../infra/routers/auth.routes.js";
+import { connectToDatabase } from "../infra/database/connect.js";
+import ErrorMiddleware from "../api/middlewares/error.middleware.js";
+import BearerAuthMiddleware from "../api/middlewares/bearer-auth.middleware.js";
+import swaggerRoutes from "../infra/routers/swagger.routes.js";
+import healthRoutes from "../infra/routers/health.routes.js";
+import userRoutes from "../infra/routers/user.routes.js";
+import tenantRoutes from "../infra/routers/tenant.routes.js";
+import authRoutes from "../infra/routers/auth.routes.js";
 
 const allowedOrigins = process.env.CORS_ORIGINS.split(',');
 

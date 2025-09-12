@@ -1,5 +1,5 @@
 import express from "express";
-import { swaggerUi, swaggerSpec } from "../../api/configs/swagger.config.js";
+import { swaggerUi, swaggerSpec } from "../../configs/swagger.config.js";
 
 const router = express.Router();
 

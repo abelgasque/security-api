@@ -92,7 +92,7 @@ const swaggerOptions = {
     },
     security: [{ bearerAuth: [] }],
   },
-  apis: [path.join(__dirname, "../../infra/routers/*.js")],
+  apis: [path.join(__dirname, "../infra/routers/*.js")],
 };
 
 const swaggerSpec = swaggerJsdoc(swaggerOptions);
